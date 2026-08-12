@@ -222,6 +222,7 @@ You should see an `8.0.x` version.
 Clone the repository or extract the project:
 
 ```bash
+git clone https://github.com/Yatharthsalil/P2P-Share.git
 cd ~/Downloads
 unzip p2pshare-fixed.zip
 cd P2PShare
