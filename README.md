@@ -616,7 +616,7 @@ Typical areas for contribution include:
 A typical development workflow:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Yatharthsalil/P2P-Share.git
 cd P2PShare
 dotnet restore
 dotnet build
