@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "5i8lNH5YNY2KNPON2zxIVS+Bprp8pcwL7vELfXCg7K0xKBAuXku/NtQZK2L4h3vO/zqkXa1ZuNr4ViwJ3joEDw==",
+  "success": true,
+  "projectFilePath": "/home/yatharth-kelkar/Downloads/P2PShare/P2PShare.csproj",
+  "expectedPackageFiles": [
+    "/home/yatharth-kelkar/.nuget/packages/system.commandline/2.0.10/system.commandline.2.0.10.nupkg.sha512",
+    "/home/yatharth-kelkar/.nuget/packages/system.io.pipelines/8.0.0/system.io.pipelines.8.0.0.nupkg.sha512",
+    "/home/yatharth-kelkar/.nuget/packages/system.reactive/5.0.0/system.reactive.5.0.0.nupkg.sha512",
+    "/home/yatharth-kelkar/.nuget/packages/zeroconf/3.7.16/zeroconf.3.7.16.nupkg.sha512"
+  ],
+  "logs": []
+}
